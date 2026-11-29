@@ -120,6 +120,10 @@ Cada carpeta que lo necesita trae un `.env.example` con valores de mentira. Cóp
 | 50 | Proyecto: la app móvil con Kotlin Multiplatform | [`codigo/proyectos/50-app-movil`](codigo/proyectos/50-app-movil) | Kotlin |
 | 51 | Proyecto: un asistente que responde con tus documentos | [`codigo/proyectos/51-asistente-rag`](codigo/proyectos/51-asistente-rag) | Python |
 
+## El libro
+
+La ficha del libro y dónde conseguirlo están en [oshy.tech](https://oshy.tech/proyectos/de-0-a-desarrollador-con-ia/).
+
 ## Ediciones
 
 Cada edición del libro tiene una etiqueta en este repositorio. Si estás leyendo una edición concreta, usa su etiqueta para que el código coincida con lo que lees.
