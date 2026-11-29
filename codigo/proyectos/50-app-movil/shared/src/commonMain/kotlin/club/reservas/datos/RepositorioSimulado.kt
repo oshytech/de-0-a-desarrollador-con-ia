@@ -60,7 +60,7 @@ class RepositorioSimulado(
             socioId in sociosInactivos ->
                 Resultado.Rechazo("socio_inactivo", "Tu cuenta no está activa. Pasa por recepción.")
             local.minute != 0 || local.hour !in 8..21 ->
-                Resultado.Rechazo("horario_no_valido", "Las reservas empiezan en punto, de 08:00 a 21:00.")
+                Resultado.Rechazo("fuera_de_horario", "Las reservas empiezan en punto, de 08:00 a 21:00.")
             momento <= ahora || local.date > hoy.plus(DIAS_DE_ANTELACION, DateTimeUnit.DAY) ->
                 Resultado.Rechazo("fuera_de_plazo", "Solo se puede reservar desde ahora hasta dentro de 14 días.")
             ocupada(pistaId, inicio) != null ->

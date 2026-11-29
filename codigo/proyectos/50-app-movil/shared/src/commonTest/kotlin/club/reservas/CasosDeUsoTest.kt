@@ -93,7 +93,7 @@ class CasosDeUsoTest {
             val api = RepositorioSimulado(reloj)
             assertIs<Resultado.Exito<Reserva>>(api.reservar("s-1", "p-1", "2026-11-24T10:00"))
             assertEquals("pista_ocupada", codigo(api.reservar("s-3", "p-1", "2026-11-24T10:00")))
-            assertEquals("horario_no_valido", codigo(api.reservar("s-3", "p-1", "2026-11-24T10:30")))
+            assertEquals("fuera_de_horario", codigo(api.reservar("s-3", "p-1", "2026-11-24T10:30")))
             assertEquals("fuera_de_plazo", codigo(api.reservar("s-3", "p-1", "2026-12-08T10:00")))
             assertEquals("socio_inactivo", codigo(api.reservar("s-2", "p-2", "2026-11-24T10:00")))
             api.reservar("s-1", "p-2", "2026-11-24T11:00")

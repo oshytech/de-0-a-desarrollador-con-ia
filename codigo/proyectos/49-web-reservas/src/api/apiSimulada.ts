@@ -56,7 +56,7 @@ export function crearApiSimulada(ahora: () => Date = () => new Date(), esperaMs 
         throw fallo(422, "socio_inactivo", "Tu cuenta no está activa. Pasa por recepción.");
       }
       if (momento.getMinutes() !== 0 || momento.getHours() < HORA_PRIMERA || momento.getHours() > HORA_ULTIMA) {
-        throw fallo(422, "horario_no_valido", "Las reservas empiezan en punto, de 08:00 a 21:00.");
+        throw fallo(422, "fuera_de_horario", "Las reservas empiezan en punto, de 08:00 a 21:00.");
       }
       if (momento <= ahora() || !diasReservables(ahora()).includes(inicio.slice(0, 10))) {
         throw fallo(422, "fuera_de_plazo", `Solo se puede reservar desde ahora hasta dentro de ${DIAS_DE_ANTELACION} días.`);

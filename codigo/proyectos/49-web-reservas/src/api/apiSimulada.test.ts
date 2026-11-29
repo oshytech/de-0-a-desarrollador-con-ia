@@ -20,7 +20,7 @@ describe("API simulada", () => {
     await api.reservar("s-1", "p-1", "2026-11-24T10:00");
 
     await expect(api.reservar("s-3", "p-1", "2026-11-24T10:00")).rejects.toMatchObject({ codigo: "pista_ocupada" });
-    await expect(api.reservar("s-3", "p-1", "2026-11-24T10:30")).rejects.toMatchObject({ codigo: "horario_no_valido" });
+    await expect(api.reservar("s-3", "p-1", "2026-11-24T10:30")).rejects.toMatchObject({ codigo: "fuera_de_horario" });
     await expect(api.reservar("s-3", "p-1", "2026-12-08T10:00")).rejects.toMatchObject({ codigo: "fuera_de_plazo" });
     await expect(api.reservar("s-2", "p-2", "2026-11-24T10:00")).rejects.toMatchObject({ codigo: "socio_inactivo" });
 
